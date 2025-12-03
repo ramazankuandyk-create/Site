@@ -1,0 +1,22 @@
+/* Сделать хедер и ссылки гибкими на маленьких экранах */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column; /* заголовок над ссылками */
+        align-items: center;
+    }
+
+    .header-links {
+        flex-direction: column; /* ссылки друг под другом */
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .header-links img {
+        width: 60px; /* уменьшение размера картинок */
+    }
+
+    .text-link {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+}
